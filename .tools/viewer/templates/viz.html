@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>__BUNDLE_TITLE__ — Карта знаний</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<script src="https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js"
+        integrity="sha384-J7Q85oZE4GJ/e7+n2aOQsLXfDwwfnA8S2nZAL5BpFsfpCF84zQD7LroZ/dMnLgex"
+        referrerpolicy="no-referrer" crossorigin="anonymous"></script>
+<style>
+/*__VIZ_CSS__*/
+</style>
+</head>
+<body>
+<header>
+  <div class="title">
+    <strong id="bundle-name"></strong>
+    <span class="muted">карта знаний проекта</span>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="Поиск по названию / ID / тегу">
+    <select id="filter-type">
+      <option value="">Все типы</option>
+    </select>
+    <select id="layout">
+      <option value="cose">сила (cose)</option>
+      <option value="concentric">концентрический</option>
+      <option value="breadthfirst">дерево</option>
+      <option value="circle">круг</option>
+      <option value="grid" selected>сетка</option>
+    </select>
+    <button id="toggle-graph" type="button" aria-pressed="false">Скрыть граф</button>
+    <button id="reset">Сброс</button>
+  </div>
+</header>
+
+<main>
+  <section id="graph"></section>
+  <div id="resize-handle" role="separator" aria-orientation="vertical" aria-label="Изменить ширину панели"></div>
+  <section id="detail">
+    <div id="detail-empty" class="muted">Нажмите на узел для просмотра деталей</div>
+    <article id="detail-content" hidden>
+      <header class="detail-header">
+        <span class="type-chip" id="detail-type"></span>
+        <h1 id="detail-title"></h1>
+        <div class="muted" id="detail-id"></div>
+      </header>
+      <dl class="frontmatter">
+        <dt>Описание</dt><dd id="detail-description"></dd>
+        <dt>Теги</dt><dd id="detail-tags"></dd>
+      </dl>
+      <hr>
+      <div id="detail-body"></div>
+      <section id="detail-backlinks" hidden>
+        <h2>Упоминается в</h2>
+        <ul id="backlinks-list"></ul>
+      </section>
+    </article>
+  </section>
+</main>
+
+<script>
+window.BUNDLE_NAME = __BUNDLE_NAME__;
+window.BUNDLE = __BUNDLE_DATA__;
+</script>
+<script>
+/*__VIZ_JS__*/
+</script>
+</body>
+</html>

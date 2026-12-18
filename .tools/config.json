@@ -1,0 +1,9 @@
+{
+  "project_name": "<<PRODUCT_NAME>>",
+  "company": "<<COMPANY>>",
+  "product_oneliner": "<<PRODUCT_ONELINER>>",
+  "base_product": "<<BASE_PRODUCT>>",
+  "mvp_horizon": "<<MVP_HORIZON>>",
+  "geography": "<<GEOGRAPHY>>",
+  "initialized_at": null
+}

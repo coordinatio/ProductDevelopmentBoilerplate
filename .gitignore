@@ -1,0 +1,40 @@
+# Локальные настройки редакторов / IDE
+/.no_git_assistance_please
+.nvim-yapt/
+.nvim-cursor/
+.cursor/
+.opencode/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Логи и временные файлы
+*.log
+*.tmp
+.DS_Store
+
+# Артефакты сборки (генерируются .tools/update.sh)
+07_artifacts/viz.html
+
+# Виртуальное окружение навыка interview-transcription
+.agents/skills/interview-transcription/.venv/
+
+# Локальные источники, рабочие копии и записи
+raw/
+02_audience/interviews/transcripts/*
+!02_audience/interviews/transcripts/README.md
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.mp4
+*.webm
+*.flac
+.env
+.env.*
+!.env.example
